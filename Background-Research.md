@@ -1,0 +1,1 @@
+All about wind data from the National Wildfire Coordinating Groups https://www.nwcg.gov/publications/pms437/weather/estimating-winds-for-fire-behavior
