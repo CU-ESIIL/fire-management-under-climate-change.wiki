@@ -1,0 +1,1 @@
+Downscaling spatiotemporal data: https://github.com/bgroenks96/generative-downscaling/blob/master/README.md
